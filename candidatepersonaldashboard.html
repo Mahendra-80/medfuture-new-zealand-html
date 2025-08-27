@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Candidate Dashboard </title>
+  <!-- css -->
+  <link rel="stylesheet" href="assets/plugins/bootstrap/bootstrap.css" />
+  <link rel="stylesheet" href="assets/css/metisMenu.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/adminstyle.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"/>
+</head>
+
+<body>
+  <nav class="sidebar dark_sidebar candidatesidebar">
+    <div class="logo d-flex justify-content-between align-items-center">
+      <a class="large_logo" href="index.html"><img src="./assets/images/logo_dark.png" alt=""></a>
+      <a class="small_logo" href="index.html"><img src="./assets/img/mini_logo.png" alt=""></a>
+      <div class="sidebar_close_icon d-lg-none">
+        <i class="fa fa-close"></i>
+      </div>
+      <div class="line_icon open_miniSide d-none d-lg-block">
+        <img src="./assets/images/admin/line.png" alt="">
+      </div>
+    </div>
+    <ul id="sidebar_menu" class="metismenu">
+      <li class="mm-active">
+        <a class="has-arrow" href="#" aria-expanded="false">
+          <div class="nav_icon_small">
+            <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3.78979 7.44141L12.6198 12.5514L21.3898 7.47141M12.6198 21.6114V12.5414" stroke="#345675" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M10.5495 2.48126L5.20952 5.44126C3.99952 6.11126 3.00952 7.79126 3.00952 9.17126V14.8213C3.00952 16.2013 3.99952 17.8813 5.20952 18.5513L10.5495 21.5213C11.6895 22.1513 13.5595 22.1513 14.6995 21.5213L20.0395 18.5513C21.2495 17.8813 22.2395 16.2013 22.2395 14.8213V9.17126C22.2395 7.79126 21.2495 6.11126 20.0395 5.44126L14.6995 2.47126C13.5495 1.84126 11.6895 1.84126 10.5495 2.48126Z" stroke="#345675" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+          </div>
+          <div class="nav_title">
+            <span>Dashboard</span>
+          </div>
+        </a>
+        <ul>
+          <li><a href="index_2.html">Dashboard</a></li>
+          <li><a href="index_3.html">Dashboard</a></li>
+          <li><a href="index.html">Dashboardr</a></li>
+        </ul>
+      </li>
+      <li class="">
+        <a href="crypto_wallet.html" aria-expanded="false">
+          <div class="nav_icon_small">
+            <svg width="16" height="22" viewBox="0 0 16 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7.7796 9.87072C7.6796 9.86072 7.5596 9.86072 7.4496 9.87072C6.3018 9.83175 5.21424 9.34756 4.41723 8.52068C3.62022 7.6938 3.17634 6.58917 3.1796 5.44072C3.1796 2.99072 5.1596 1.00072 7.6196 1.00072C8.20201 0.990216 8.78079 1.09453 9.32289 1.3077C9.86499 1.52087 10.3598 1.83874 10.779 2.24313C11.1983 2.64753 11.5338 3.13055 11.7664 3.66461C11.999 4.19867 12.1241 4.77331 12.1346 5.35572C12.1451 5.93813 12.0408 6.51691 11.8276 7.05901C11.6144 7.60111 11.2966 8.09592 10.8922 8.51517C10.4878 8.93443 10.0048 9.26993 9.47071 9.50251C8.93665 9.7351 8.36201 9.86022 7.7796 9.87072ZM2.7796 13.5607C0.3596 15.1807 0.3596 17.8207 2.7796 19.4307C5.5296 21.2707 10.0396 21.2707 12.7896 19.4307C15.2096 17.8107 15.2096 15.1707 12.7896 13.5607C10.0496 11.7307 5.5396 11.7307 2.7796 13.5607Z" stroke="#112B53" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+          </div>
+          <div class="nav_title">
+            <span>My Profile</span>
+          </div>
+        </a>
+      </li>
+      <li class="">
+        <a href="crypto_wallet.html" aria-expanded="false">
+          <div class="nav_icon_small">
+            <svg width="17" height="21" viewBox="0 0 17 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8.5896 10V13.5C8.5896 15.43 10.1596 17 12.0896 17C14.0196 17 15.5896 15.43 15.5896 13.5V8C15.5896 4.13 12.4596 1 8.5896 1C4.7196 1 1.5896 4.13 1.5896 8V14C1.5896 17.31 4.2796 20 7.5896 20" stroke="#345675" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>              
+          </div>
+          <div class="nav_title">
+            <span>Applied Jobs</span>
+          </div>
+        </a>
+      </li>
+      <li class="">
+        <a href="crypto_wallet.html" aria-expanded="false">
+          <div class="nav_icon_small">
+            <svg width="23" height="22" viewBox="0 0 23 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M11.6199 4.49165V19.4917M7.36987 7.49165H5.11987M8.11987 10.4917H5.11987M21.6199 15.7417V3.67165C21.6199 2.47165 20.6399 1.58165 19.4499 1.68165H19.3899C17.2899 1.86165 14.0999 2.93165 12.3199 4.05165L12.1499 4.16165C11.8599 4.34165 11.3799 4.34165 11.0899 4.16165L10.8399 4.01165C9.05987 2.90165 5.87987 1.84165 3.77987 1.67165C2.58987 1.57165 1.61987 2.47165 1.61987 3.66165V15.7417C1.61987 16.7017 2.39987 17.6017 3.35987 17.7217L3.64987 17.7617C5.81987 18.0517 9.16987 19.1517 11.0899 20.2017L11.1299 20.2217C11.3999 20.3717 11.8299 20.3717 12.0899 20.2217C14.0099 19.1617 17.3699 18.0517 19.5499 17.7617L19.8799 17.7217C20.8399 17.6017 21.6199 16.7017 21.6199 15.7417Z" stroke="#345675" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+          </div>
+          <div class="nav_title">
+            <span>Engagement Services</span>
+          </div>
+        </a>
+      </li>
+      <li class="">
+        <a href="crypto_wallet.html" aria-expanded="false">
+          <div class="nav_icon_small">
+            <svg width="23" height="22" viewBox="0 0 23 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M13.6199 1H8.61987C3.61987 1 1.61987 3 1.61987 8V14C1.61987 19 3.61987 21 8.61987 21M13.6199 1V5C13.6199 8 14.6199 9 17.6199 9H21.6199M13.6199 1L21.6199 9M21.6199 9V12" stroke="#345675" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+          </div>
+          <div class="nav_title">
+            <span>Compliance </span>
+          </div>
+        </a>
+      </li>
+      <li class="">
+        <a class="has-arrow" href="#" aria-expanded="false">
+          <div class="nav_icon_small">
+            <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12.6199 8V13M21.3699 13.25C21.3699 18.08 17.4499 22 12.6199 22C7.78987 22 3.86987 18.08 3.86987 13.25C3.86987 8.42 7.78987 4.5 12.6199 4.5C17.4499 4.5 21.3699 8.42 21.3699 13.25Z" stroke="#345675" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M9.61987 2H15.6199" stroke="#345675" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              
+          </div>
+          <div class="nav_title">
+            <span>Time Sheet </span>
+          </div>
+        </a>
+        <ul>
+          <li><a href="index_4.html">Dashboard</a></li>
+          <li><a href="index_5.html">Dashboard</a></li>
+          <li><a href="index66.html">Dashboardr</a></li>
+        </ul>
+      </li>
+      <li class="">
+        <a href="crypto_wallet.html" aria-expanded="false">
+          <div class="nav_icon_small">
+            <svg width="25" height="22" viewBox="0 0 25 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4.61987 16.9998V9.99984M8.61987 16.9998V9.99984M12.6199 16.9998V9.99984M16.6199 16.9998V9.99984M20.6199 16.9998V9.99984M1.61987 20.9998H23.6199M12.9899 1.14984L21.9899 4.74984C22.3399 4.88984 22.6199 5.30984 22.6199 5.67984V8.99984C22.6199 9.54984 22.1699 9.99984 21.6199 9.99984H3.61987C3.06987 9.99984 2.61987 9.54984 2.61987 8.99984V5.67984C2.61987 5.30984 2.89987 4.88984 3.24987 4.74984L12.2499 1.14984C12.4499 1.06984 12.7899 1.06984 12.9899 1.14984ZM22.6199 20.9998H2.61987V17.9998C2.61987 17.4498 3.06987 16.9998 3.61987 16.9998H21.6199C22.1699 16.9998 22.6199 17.4498 22.6199 17.9998V20.9998Z" stroke="#345675" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              
+          </div>
+          <div class="nav_title">
+            <span>Bank Details</span>
+          </div>
+        </a>
+      </li>
+      <li class="">
+        <a href="crypto_wallet.html" aria-expanded="false">
+          <div class="nav_icon_small">
+            <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10.1199 13.75C10.1199 14.72 10.8699 15.5 11.7899 15.5H13.6699C14.4699 15.5 15.1199 14.82 15.1199 13.97C15.1199 13.06 14.7199 12.73 14.1299 12.52L11.1199 11.47C10.5299 11.26 10.1299 10.94 10.1299 10.02C10.1299 9.18 10.7799 8.49 11.5799 8.49H13.4599C14.3799 8.49 15.1299 9.27 15.1299 10.24M12.6199 7.5V16.5" stroke="#345675" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M22.6199 12C22.6199 17.52 18.1399 22 12.6199 22C7.09987 22 2.61987 17.52 2.61987 12C2.61987 6.48 7.09987 2 12.6199 2M22.6199 6V2M22.6199 2H18.6199M22.6199 2L17.6199 7" stroke="#345675" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>              
+          </div>
+          <div class="nav_title">
+            <span>Refer & Earn Points</span>
+          </div>
+        </a>
+      </li>
+      <li class="">
+        <a href="crypto_wallet.html" aria-expanded="false">
+          <div class="nav_icon_small">
+            <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M22.6199 12C22.6199 6.48 18.1399 2 12.6199 2C7.09987 2 2.61987 6.48 2.61987 12C2.61987 17.52 7.09987 22 12.6199 22" stroke="#345675" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M8.61982 3H9.61982C7.66986 8.84157 7.66986 15.1584 9.61982 21H8.61982M15.6198 3C16.5898 5.92 17.0798 8.96 17.0798 12" stroke="#345675" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M3.61987 16.0015V15.0015C6.53987 15.9715 9.57987 16.4615 12.6199 16.4615M3.61987 9.00154C9.46144 7.05157 15.7783 7.05157 21.6199 9.00154M20.1199 14.7015C19.7499 14.5915 19.3299 14.5215 18.8699 14.5215C17.878 14.5215 16.9267 14.9156 16.2253 15.617C15.5239 16.3183 15.1299 17.2696 15.1299 18.2615C15.1299 19.2534 15.5239 20.2047 16.2253 20.9061C16.9267 21.6075 17.878 22.0015 18.8699 22.0015C20.9299 22.0015 22.6099 20.3215 22.6099 18.2615C22.6128 17.5208 22.3934 16.7962 21.9799 16.1815M19.4099 13.3715L20.6599 14.8015L19.1999 15.8615" stroke="#345675" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>              
+          </div>
+          <div class="nav_title">
+            <span>Resources</span>
+          </div>
+        </a>
+      </li>
+      <li class="">
+        <a href="crypto_wallet.html" aria-expanded="false">
+          <div class="nav_icon_small">
+            <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18.6199 18.8617H17.8599C17.0599 18.8617 16.2999 19.1717 15.7399 19.7317L14.0299 21.4217C13.2499 22.1917 11.9799 22.1917 11.1999 21.4217L9.48987 19.7317C8.92987 19.1717 8.15987 18.8617 7.36987 18.8617H6.61987C4.95987 18.8617 3.61987 17.5317 3.61987 15.8917V4.98172C3.61987 3.34172 4.95987 2.01172 6.61987 2.01172H18.6199C20.2799 2.01172 21.6199 3.34172 21.6199 4.98172V15.8917C21.6199 17.5217 20.2799 18.8617 18.6199 18.8617Z" stroke="#345675" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M7.61987 9.16108C7.61987 8.23108 8.37987 7.47108 9.30987 7.47108C10.2399 7.47108 10.9999 8.23108 10.9999 9.16108C10.9999 11.0411 8.32987 11.2411 7.73987 13.0311C7.61987 13.4011 7.92987 13.7711 8.31987 13.7711H10.9999M16.6599 13.7611V8.05108C16.6604 7.92473 16.6197 7.80165 16.5439 7.70057C16.4681 7.59949 16.3613 7.52593 16.2399 7.49108C16.1176 7.45654 15.9875 7.46219 15.8686 7.5072C15.7498 7.55221 15.6486 7.63419 15.5799 7.74108C14.8599 8.90108 14.0799 10.2211 13.3999 11.3811C13.2899 11.5711 13.2899 11.8211 13.3999 12.0111C13.5099 12.2011 13.7199 12.3211 13.9499 12.3211H17.6199" stroke="#345675" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>                 
+          </div>
+          <div class="nav_title">
+            <span>Supports</span>
+          </div>
+        </a>
+      </li>
+
+    </ul>
+  </nav>
+
+
+  <section class="main_content dashboard_part large_header_bg">
+    <div class="container-fluid g-0">
+      <div class="row">
+        <div class="col-lg-12 p-0 ">
+          <div class="header_iner d-flex justify-content-between align-items-center">
+            <div class="sidebar_icon d-lg-none me-3">
+              <i class="fa-solid fa-bars"></i>
+            </div>
+            <div class="header_right dashboradheaderight d-flex justify-content-between align-items-center">
+              <div class="pagetitle">
+                <h3 class="size24">Dashboard</h3>
+              </div>
+              <div class="header_notification_warp d-flex align-items-center">
+                <div class="search">
+                  <form action="" class="admin_search me-5">
+                    <input type="text" placeholder="Search" spellcheck="false" data-ms-editor="true">
+                  </form>
+                </div>
+                <div class="profile_info d-flex align-items-center">
+                  <div class="profile_thumb mr_20 me-4 position-relative">
+                    <span class="thumbname">Dr. Presley Soares</span>
+                    <img src="./assets/images/doctor.png" alt="#">
+                    <div class="profile_info_iner">
+                      <div class="profile_author_name">
+                        <h5>Dr. Presley Soares</h5>
+                      </div>
+                      <div class="profile_info_details">
+                        <a href="#">My Profile </a>
+                        <a href="#">Log Out </a>
+                      </div>
+                    </div>
+                  </div>
+                  <li>
+                    <a class="bell_notification_clicker nav-link-notify  me-4" href="#">
+                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10.4989 20.5299C7.94702 20.5299 5.39512 20.1599 2.97464 19.4199C2.05464 19.1299 1.35369 18.5399 1.04702 17.7699C0.729405 16.9999 0.838928 16.1499 1.34274 15.3899L2.60226 13.4799C2.86512 13.0799 3.10607 12.2799 3.10607 11.8099V8.91992C3.10607 5.19992 6.42464 2.16992 10.4989 2.16992C14.5732 2.16992 17.8918 5.19992 17.8918 8.91992V11.8099C17.8918 12.2699 18.1327 13.0799 18.3956 13.4899L19.6442 15.3899C20.1151 16.1099 20.2027 16.9799 19.8851 17.7699C19.5675 18.5599 18.8775 19.1599 18.0123 19.4199C15.6027 20.1599 13.0508 20.5299 10.4989 20.5299ZM10.4989 3.66992C7.33369 3.66992 4.74893 6.01992 4.74893 8.91992V11.8099C4.74893 12.5399 4.42036 13.6199 4.01512 14.2499L2.75559 16.1599C2.51464 16.5299 2.44893 16.9199 2.59131 17.2499C2.72274 17.5899 3.05131 17.8499 3.50036 17.9899C8.07845 19.3899 12.9304 19.3899 17.5085 17.9899C17.9027 17.8699 18.2094 17.5999 18.3518 17.2399C18.4942 16.8799 18.4613 16.4899 18.2423 16.1599L16.9827 14.2499C16.5665 13.5999 16.2489 12.5299 16.2489 11.7999V8.91992C16.2489 6.01992 13.6751 3.66992 10.4989 3.66992Z" fill="#BBBBBB"></path>
+                        <path d="M12.5363 3.93969C12.4596 3.93969 12.383 3.92969 12.3063 3.90969C11.9887 3.82969 11.682 3.76969 11.3863 3.72969C10.4554 3.61969 9.55727 3.67969 8.71394 3.90969C8.40727 3.99969 8.0787 3.90969 7.8706 3.69969C7.66251 3.48969 7.59679 3.18969 7.71727 2.91969C8.16632 1.86969 9.26155 1.17969 10.5101 1.17969C11.7587 1.17969 12.8539 1.85969 13.303 2.91969C13.4125 3.18969 13.3577 3.48969 13.1496 3.69969C12.9854 3.85969 12.7554 3.93969 12.5363 3.93969Z" fill="#BBBBBB"></path>
+                        <path d="M10.4997 22.8096C9.41544 22.8096 8.36401 22.4096 7.59734 21.7096C6.83067 21.0096 6.39258 20.0496 6.39258 19.0596H8.03544C8.03544 19.6496 8.29829 20.2296 8.75829 20.6496C9.21829 21.0696 9.85353 21.3096 10.4997 21.3096C11.8578 21.3096 12.964 20.2996 12.964 19.0596H14.6069C14.6069 21.1296 12.7669 22.8096 10.4997 22.8096Z" fill="#BBBBBB"></path>
+                        </svg>
+                    </a>
+                    <div class="Menu_NOtification_Wrap d-none">
+                      <div class="notification_Header">
+                        <h4>Notifications</h4>
+                      </div>
+                      <div class="Notification_body">
+  
+                        <div class="single_notify d-flex align-items-center">
+                          <div class="notify_thumb">
+                            <!-- <a href="#"><img src="img/staf/2.png" alt=""></a> -->
+                          </div>
+                          <div class="notify_content">
+                            <a href="#">
+                              <h5>Cool Marketing </h5>
+                            </a>
+                            <p>Lorem ipsum dolor sit amet</p>
+                          </div>
+                        </div>
+  
+                        <div class="single_notify d-flex align-items-center">
+                          <div class="notify_thumb">
+                            <!-- <a href="#"><img src="img/staf/4.png" alt=""></a> -->
+                          </div>
+                          <div class="notify_content">
+                            <a href="#">
+                              <h5>Awesome packages</h5>
+                            </a>
+                            <p>Lorem ipsum dolor sit amet</p>
+                          </div>
+                        </div>
+  
+                        <div class="single_notify d-flex align-items-center">
+                          <div class="notify_thumb">
+                            <!-- <a href="#"><img src="img/staf/3.png" alt=""></a> -->
+                          </div>
+                          <div class="notify_content">
+                            <a href="#">
+                              <h5>what a packages</h5>
+                            </a>
+                            <p>Lorem ipsum dolor sit amet</p>
+                          </div>
+                        </div>
+  
+                        <div class="single_notify d-flex align-items-center">
+                          <div class="notify_thumb">
+                            <!-- <a href="#"><img src="img/staf/2.png" alt=""></a> -->
+                          </div>
+                          <div class="notify_content">
+                            <a href="#">
+                              <h5>Cool Marketing </h5>
+                            </a>
+                            <p>Lorem ipsum dolor sit amet</p>
+                          </div>
+                        </div>
+  
+                        <div class="single_notify d-flex align-items-center">
+                          <div class="notify_thumb">
+                            <!-- <a href="#"><img src="img/staf/4.png" alt=""></a> -->
+                          </div>
+                          <div class="notify_content">
+                            <a href="#">
+                              <h5>Awesome packages</h5>
+                            </a>
+                            <p>Lorem ipsum dolor sit amet</p>
+                          </div>
+                        </div>
+  
+                        <div class="single_notify d-flex align-items-center">
+                          <div class="notify_thumb">
+                            <!-- <a href="#"><img src="img/staf/3.png" alt=""></a> -->
+                          </div>
+                          <div class="notify_content">
+                            <a href="#">
+                              <h5>what a packages</h5>
+                            </a>
+                            <p>Lorem ipsum dolor sit amet</p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="nofity_footer">
+                        <div class="submit_button text-center pt_20">
+                          <a href="#" class="btn_1 green">See More</a>
+                        </div>
+                      </div>
+                    </div>
+                  </li>
+                  <li>
+                    <a class="bell_notification_clicker nav-link-notify  me-4" href="#">
+                      <svg width="26" height="18" viewBox="0 0 26 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4.56749 0H21.6727C22.7197 0 23.7237 0.379285 24.464 1.05442C25.2042 1.72955 25.6201 2.64522 25.6201 3.6V14.4C25.6201 15.3548 25.2042 16.2705 24.464 16.9456C23.7237 17.6207 22.7197 18 21.6727 18H4.56749C3.52058 18 2.51655 17.6207 1.77627 16.9456C1.036 16.2705 0.620117 15.3548 0.620117 14.4V3.6C0.620117 2.64522 1.036 1.72955 1.77627 1.05442C2.51655 0.379285 3.52058 0 4.56749 0ZM4.56749 1.2C3.90959 1.2 3.33064 1.404 2.88328 1.764L13.1201 7.8L23.357 1.764C22.9096 1.404 22.3306 1.2 21.6727 1.2H4.56749ZM13.1201 9.252L2.10696 2.736C2.0017 3 1.93591 3.3 1.93591 3.6V14.4C1.93591 15.0365 2.21316 15.647 2.70668 16.0971C3.20019 16.5471 3.86955 16.8 4.56749 16.8H21.6727C22.3707 16.8 23.04 16.5471 23.5336 16.0971C24.0271 15.647 24.3043 15.0365 24.3043 14.4V3.6C24.3043 3.3 24.2385 3 24.1333 2.736L13.1201 9.252Z" fill="#8D8A8A"></path>
+                        </svg>
+                    </a>
+                  </li>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="main_content_iner overly_inner ">
+      <div class="row gy-5 welcomeondashboard">
+        <div class="size34"><img src="assets/images/handicon.png" alt="icon" class="img-fluid me-3 handicon"><span>Welcome Dr. Presley Soares </span></div>
+        <div class="col-xxl-8 col-xl-12">
+          <div class="profiledetailcard">
+            <div class="doctorprofileblock display align-items-start justify-content-between">
+              <div class="doctordetail display ">
+                  <div class="doctorimg">
+                      <img src="assets/images/doctor.png" alt="profile" class="img-fluid">
+                  </div>
+                  <div class="doctor">
+                      <div class="doctorinfo">Dr. Presley Soares</div>
+                      <div class="candidatedob">
+                        <span>Male |</span> <span>25th June 1998</span>
+                      </div>
+                  </div>
+              </div>
+                  <a href="mailto:Orlando@united.com " class="profile-completed text-end text-white">Orlando@united.com </a>
+          </div>
+          <div class="candidate_detail display">
+            <div class="detailistwrap d-flex flex-column">
+              <div class="detailist">
+               <span>Home Address</span>
+               <span>6 Manor wood place,</span>
+               <span>Mitcham </span>
+               <span>VIC 2132 </span>
+               <span>Australia</span>
+              </div>
+            </div>
+            <div class="detailistwrap d-flex flex-column">
+              <div class="detailist">
+                <span>Mobile Number</span>
+               <span>0400 713 855 </span>
+              </div>
+              <div class="detailist">
+                <span>Office Number</span>
+                <span>0400 713 855 </span>
+              </div>
+            </div>
+            <div class="detailistwrap d-flex flex-column">
+              <div class="detailist">
+                <span>Specialty</span>
+                <span>Speech Therapy </span>
+              </div>
+              <div class="detailist">
+                <span>Placement Type</span>
+                <span>Type Introductory</span>
+              </div>
+            </div>
+            <div class="detailistwrap d-flex flex-column">
+              <div class="detailist">
+                <span>Profession</span>
+                <span>Allied Health Profession </span>
+              </div>
+              <div class="detailist">
+                <span>Seniority</span>
+                <span>Emergency Care </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+        <div class="col-xxl-4 col-xl-12">
+          <div class="myprofilecard profile_summery display">
+            <h6 >Profile Summery</h6>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+              Ut enim ad minim veniam, </p>
+              <div class="engagmentstatus w-100 d-flex justify-content-between">
+                <h6>Engagement Status</h6>
+                <div class="sameasclient  display gx-4">
+                  <p class="mb-0">Active</p>
+                  <label class="form-label lms_checkbox_1" for="auto-1">
+                      <input type="checkbox" id="auto-1"><div class="slider-check round">
+                      </div>
+                    </label>
+                </div>
+              </div>
+            </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="myprofilecard dashboardcards">
+            <h6>My Profile</h6>
+            <div class="row">
+              <div class="col-sm-6">
+                <div class="profilesteps">
+                  <ul>
+                    <li>All</li>
+                    <li>Login Credentials</li>
+                    <li>Personal Information</li>
+                    <li>Geography Information</li>
+                    <li>Professional Information</li>
+                    <li>Employment Preference </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="processbar text-center">
+                  <div class="progress-container">
+                      <canvas id="progressCanvas1" width="200" height="200"></canvas>
+                      <span id="progressCounter1" class="progress-counter">0%</span>
+                  </div>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="appliedjobs dashboardcards">
+            <h6>Applied Job</h6>
+            <div class="row">
+              <div class="col-sm-6 align-self-center">
+                <div class="viewstatus display flex-column">
+                  <span>35</span>
+                  <span>view status</span>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="appliedcategory">
+                  <div class="display flex-column gap60 align-items-start">
+                    <div class="permanent">
+                      <span>Permanent </span>
+                      <span>10</span>
+                    </div>
+                    <div class="permanent">
+                      <span>Locum </span>
+                      <span>25</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="appliedjobs  dashboardcards">
+            <div class="display justify-content-between mb-lg-5 mb-4">
+              <div class="registrationdate">
+                Registered Date - 04-04-2023
+              </div>
+              <div class="availabilitydate">Next Availability - 04-06-2023</div>
+            </div>
+            <div class="schedulecard justify-content-between display flex-wrap">
+              <div class="schedulecardlist">
+                <span>10</span>
+                <div class="cardbutton">Saved Jobs</div>
+              </div>
+              <div class="schedulecardlist">
+                <span>27</span>
+                <div class="cardbutton">Submissions</div>
+              </div>
+              <div class="schedulecardlist">
+                <span>3</span>
+                <div class="cardbutton">Interviews</div>
+              </div>
+              <div class="schedulecardlist">
+                <span>15</span>
+                <div class="cardbutton">Offers</div>
+              </div>  
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="myprofilecard dashboardcards">
+            <h6>Compliance</h6>
+            <div class="row">
+              <div class="col-sm-6">
+                <div class="profilesteps">
+                  <ul>
+                    <li>All</li>
+                    <li>ID Check</li>
+                    <li>Background Checks</li>
+                    <li>Education - Skills & Training</li>
+                    <li>Health check & Assessment</li>
+                    <li>Statutory Declaration</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="processbar text-center">
+                  <div class="progress-container">
+                    <canvas id="progressCanvas3" width="200" height="200"></canvas>
+                    <span id="progressCounter3" class="progress-counter">0%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="myprofilecard dashboardcards">
+            <div class="d-flex flex-column gap40">
+            <div class="display justify-content-between">
+              <h6>My Profile</h6>
+              <span>105 Jobs</span>
+            </div>
+            <div class="progress" role="progressbar" aria-label="Warning example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-bar text-bg-warning" style="width: 50% ;color:#ffff;">50%</div>
+              <!-- <span class="badge">50%</span> -->
+            </div>
+            <div class="jobtype d-flex justify-content-between">
+              <span>General Practitioner – Full Time or Part Time </span>
+              <button class="btn">View all</button>
+            </div>
+          </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="appliedjobs earnpoints display flex-column gap60 align-items-start">
+            <h6>Refer & Earn Points</h6>
+            <div class="row w-100">
+              <div class="col-sm-6">
+                <div class="slidearrow">
+                  <img src="assets/images/admin/rightarrowslide.png" alt="" class="img-fluid">
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="referamount display flex-column gap40">
+                  <span>$20</span>
+                  <span>Medfuture Doctor</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="footer_part">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="footer_iner text-center">
+              <p>Copyrights © 2023 Medfuture</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="assets/js/jquery-3.6.0.js"></script>
+  <script src="assets/plugins/bootstrap/bootstrap.min.js"></script>
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script src="./assets/js/metisMenu.js"></script>
+  <script src="assets/js/adminscipt.js"></script>
+</body>
+<script>
+  window.onload = function() {
+  class ProgressBar {
+    constructor(canvasId, counterId, radius) {
+      this.canvas = document.getElementById(canvasId);
+      this.context = this.canvas.getContext("2d");
+      this.counter = document.getElementById(counterId);
+      this.radius = radius;
+      this.currentProgress = 0;
+      this.targetProgress = 0;
+      this.animationSpeed = 1;
+    }
+
+    setProgress(progress) {
+      this.targetProgress = progress;
+      this.animateProgress();
+    }
+
+    animateProgress() {
+      if (this.currentProgress < this.targetProgress) {
+        this.currentProgress += this.animationSpeed;
+        this.drawProgress();
+        requestAnimationFrame(this.animateProgress.bind(this));
+      }
+    }
+
+    drawProgress() {
+      const centerX = this.canvas.width / 2;
+      const centerY = this.canvas.height / 2;
+      const startAngle = -Math.PI / 2; // Start at the top
+      const endAngle = startAngle + 2 * Math.PI;
+
+      this.context.clearRect(0, 0, this.canvas.width, this.canvas.height);
+
+      this.context.beginPath();
+      this.context.arc(centerX, centerY, this.radius, startAngle, endAngle);
+      this.context.lineWidth = 10;
+      this.context.strokeStyle = "#f2f2f2";
+      this.context.stroke();
+
+      const progressAngle = (2 * Math.PI) * (this.currentProgress / 100) + startAngle;
+      this.context.beginPath();
+      this.context.arc(centerX, centerY, this.radius, startAngle, progressAngle);
+      this.context.lineWidth = 10;
+      this.context.strokeStyle = "#4caf50";
+      this.context.stroke();
+
+      this.counter.textContent = this.currentProgress + "%";
+    }
+  }
+
+  const progressBar1 = new ProgressBar("progressCanvas1", "progressCounter1", 80);
+  const progressBar2 = new ProgressBar("progressCanvas2", "progressCounter2", 60);
+  const progressBar3 = new ProgressBar("progressCanvas3", "progressCounter3", 40);
+
+  progressBar1.setProgress(75);
+  progressBar2.setProgress(50);
+  progressBar3.setProgress(25);
+};
+</script>
+
+</html>

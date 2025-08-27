@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Animated Circular Progress Bar with Counter</title>
+  <style>
+    .progress-bar-container {
+      position: relative;
+      width: 200px;
+      height: 200px;
+    }
+
+    .progress-bar {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      border: 10px solid #dddddd;
+    }
+
+    .progress-bar-fill {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      border: 10px solid #00aabb;
+      animation: progress-fill 2s linear infinite;
+      transform: rotate(-90deg);
+      border-right-color: transparent;
+      border-top-color: transparent;
+    }
+
+    @keyframes progress-fill {
+      0% { transform: rotate(-90deg); }
+      100% { transform: rotate(270deg); }
+    }
+
+    .counter {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 24px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar-container">
+    <div class="progress-bar">
+      <div class="progress-bar-fill"></div>
+    </div>
+    <div class="counter">0%</div>
+  </div>
+
+  <script>
+    function animateProgressBar(value) {
+      var progressBarFill = document.querySelector('.progress-bar-fill');
+      var counter = document.querySelector('.counter');
+
+      // Update the progress bar fill and counter
+      progressBarFill.style.transform = `rotate(${value * 3.6 - 90}deg)`;
+      counter.textContent = value + '%';
+    }
+
+    function updateProgressBar() {
+      var value = Math.floor(Math.random() * 101); // Random value between 0 and 100
+      animateProgressBar(value);
+    }
+
+    // Call the updateProgressBar function initially
+    updateProgressBar();
+
+    // Call the updateProgressBar function every 2 seconds
+    setInterval(updateProgressBar, 2000);
+  </script>
+</body>
+</html>

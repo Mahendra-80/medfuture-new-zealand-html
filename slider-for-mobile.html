@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <style>
+    .swiper-container {
+      width: 100%;
+      height: 300px;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="swiper-container">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <ul>
+          <li>Row 1, Item 1</li>
+          <li>Row 1, Item 2</li>
+          <li>Row 1, Item 3</li>
+        </ul>
+      </div>
+      <div class="swiper-slide">
+        <ul>
+          <li>Row 2, Item 1</li>
+          <li>Row 2, Item 2</li>
+          <li>Row 2, Item 3</li>
+        </ul>
+      </div>
+      <div class="swiper-slide">
+        <ul>
+          <li>Row 3, Item 1</li>
+          <li>Row 3, Item 2</li>
+          <li>Row 3, Item 3</li>
+        </ul>
+      </div>
+      <!-- Add more slides with different row data -->
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script>
+    var swiper = new Swiper('.swiper-container', {
+      slidesPerView: 1, // Number of slides visible in the viewport
+      slidesPerColumn: 3, // Number of rows
+      spaceBetween: 10, // Space between slides
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+    });
+  </script>
+</body>
+</html>
